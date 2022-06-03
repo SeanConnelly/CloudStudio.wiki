@@ -92,8 +92,9 @@
 - [ ] Move UI widgets into a separate vanilla library for reuse
 - [ ] Integrate Web Terminal
 - [ ] Improve recovery from F5 events (recover to the previous state)
-- [ ] Save and tag (name) a workspace (opened documents, position, settings)
-- [ ] Preview with reload 
+- [ ] Save and name an edit session / workspace (opened documents, position, settings)
+- [ ] Open / swap seemlessly between named edit sessions / workspaces
+- [ ] CSP Preview with "on compile" reloading 
 - [ ] Code suggestion / completion
 - [ ] Type checking
 - [ ] Built in refactoring
