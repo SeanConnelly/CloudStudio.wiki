@@ -1,3 +1,14 @@
+## General Requirements (not pinned to version)
+
+### General
+- [ ] ZPM Install
+- [ ] Move class page data into API functions (reduce to a single index page)
+- [ ] Move client code towards TypeScript (when design is stable) and build tools
+- [ ] Move action code into a redux library
+- [ ] Create a unit test solution around redux action
+- [ ] Move UI widgets into a separate vanilla library for reuse
+- [ ] Integrate Web Terminal
+
 ## Version 0.1 Requirements
 
 ### UI
