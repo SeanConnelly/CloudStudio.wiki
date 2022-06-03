@@ -9,6 +9,7 @@
 ### UI
 - [ ] Resize dragbars
 - [ ] Collapse explorer / focus mode
+- [ ] Mask an area leading into a menu section to allow diagonal mouse movements (prevent menu closing when mouse movement is not precise)
 
 ### File Menu
 - [ ] Save All
