@@ -1,5 +1,9 @@
 ## Version 0.1 Requirements
 
+### UI
+- [ ] Resize dragbars
+- [ ] Collapse explorer / focus mode
+
 ### File Menu
 - [ ] Save All
 - [ ] Save As
@@ -30,19 +34,35 @@
   - [ ] Inject XML into CLS and save CLS  
   - [ ] DTL and CLS need to be opened at same time and sync'd as a symbiotic entity
 
+### Build
+- [ ] Compile All
+
+### Tools
+- [ ] Export(s)
+- [ ] Integrate "classic" Add-ins
+  - [ ] .NET Gateway Wizard
+  - [ ] Java Gateway Wizard
+  - [ ] SOAP Wizard
+  - [ ] XML Schema Wizard
+  - [ ] XSL Transform Wizard
+
+### Utilities
+- [ ] Launch Management Portal
+- [ ] Launch Web Terminal (show option only if installed)
+
 ## Version 0.2 Requirements
 
 ### Code Tracker
-- [ ] Code tracking "Task Scheduler" class - A really simple "never lose an important change" solution
-  - [ ] Instructions to install as a scheduled task (automate?), runs every minute
-  - [ ] Harvest snapshots of changed code into a history log
+- [ ] Code tracking class - A really simple "never lose an important change" solution
+  - [ ] Trigger on item save
+  - [ ] Harvest snapshots of changed code into a history log (start / end states of a code session)
   - [ ] Deep freeze code items that are tagged into a project version
   - [ ] Clean up older items. Keep frozen items / final version that day / that week / that month, depending on time elapsed
 
 ### Code Difference
 - [ ] A solution to view tracked versions and compare to current version (model on WebStorm IDE solution)
       
-### Project
+### Projects
 
 - [ ] Never auto open project items :)
 - [ ] Create an abstract project class with augmented meta data
