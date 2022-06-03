@@ -1,15 +1,10 @@
-## General Requirements (not pinned to version)
-
-### General
-- [ ] ZPM Install
-- [ ] Move class page data into API functions (reduce to a single index page)
-- [ ] Move client code towards TypeScript (when design is stable) and build tools
-- [ ] Move action code into a redux library
-- [ ] Create a unit test solution around redux action
-- [ ] Move UI widgets into a separate vanilla library for reuse
-- [ ] Integrate Web Terminal
-
 ## Version 0.1 Requirements
+
+### Syntax Highlighting
+- [ ] Improve CLS to include embedded code types
+- [ ] Support other ICS types
+- [ ] Provide custom theme(s) specific to ObjectScript
+- [ ] Provide ability to customise theme
 
 ### UI
 - [ ] Resize dragbars
@@ -85,6 +80,26 @@
   - [ ] Add Recent Projects to explorer quick menu
 - [ ] Project Menu Actions
 - [ ] Project Management Page
+
+## General Requirements (not yet pinned to a version)
+
+### General
+- [ ] ZPM Install
+- [ ] Move class page data into API functions (reduce to a single index page)
+- [ ] Move client code towards TypeScript (when the design is stable) and build tools
+- [ ] Move action code into a redux library
+- [ ] Create a unit test solution around redux action
+- [ ] Move UI widgets into a separate vanilla library for reuse
+- [ ] Integrate Web Terminal
+- [ ] Improve recovery from F5 events (recover to the previous state)
+- [ ] Save and tag (name) a workspace (opened documents, position, settings)
+- [ ] Preview with reload 
+- [ ] Code suggestion / completion
+- [ ] Type checking
+- [ ] Built in refactoring
+- [ ] Integration Debugger (time traveller)
+- [ ] Live coding
+- [ ] Integrated Unit Testing
  
 
 
